@@ -119,6 +119,15 @@ class BotLogic:
         Скриншот -> Скан ХП -> Поиск -> Атака -> Скиллы -> Лут
         """
         while self.is_running:
+            # Проверка на наличие модели перед поиском
+            if self.enable_yolo and getattr(self.vision, 'yolo_model', None) is None:
+                print("\n[!!! КРИТИЧЕСКАЯ ОШИБКА !!!]")
+                print("Файл нейросети 'best.pt' НЕ НАЙДЕН в папке с ботом!")
+                print("Пожалуйста, скопируйте 'best.pt' в папку рядом с файлом main.py")
+                print("Работа бота остановлена.")
+                self.stop()
+                break
+                
             # 1. Захват кадра
             img = self.screen.get_screenshot()
 
