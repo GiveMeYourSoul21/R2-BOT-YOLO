@@ -1,0 +1,8 @@
+mss==9.0.1
+numpy
+opencv-python
+pydirectinput
+keyboard
+customtkinter
+pillow
+ultralytics

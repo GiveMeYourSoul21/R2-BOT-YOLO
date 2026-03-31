@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# YOLOv8 & Ultralytics
+yolo*.pt
+# except our specific trained model if we want to commit it:
+# !runs/detect/train/weights/best.pt
+
+# Изображения, датасеты и логи
+screenshots/
+templates/
+R2.v2i.yolov11.zip
+DATABESE/
+runs/
+
+# IDE и OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Конфигурация конкретного пользователя
+settings.json
