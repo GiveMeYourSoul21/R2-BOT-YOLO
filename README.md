@@ -39,7 +39,7 @@ pip install -r requirements.txt
 *(Это скачает OpenCV, PyTorch, CustomTkinter и Ultralytics YOLO).*
 
 ### 3. Нейросеть
-Убедитесь, что ваш натренированный файл нейросети находится по пути `runs/detect/train/weights/best.pt`.
+Убедитесь, что ваш натренированный файл нейросети (`best.pt`) лежит прямо в главной папке рядом с файлом `main.py`.
 
 ---
 

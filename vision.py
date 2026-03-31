@@ -11,8 +11,12 @@ class Vision:
         self.prev_frame = None
         self.load_yolo_model() # Пытаемся подгрузить YOLO при старте, если она уже обучена
 
-    def load_yolo_model(self, model_path="runs/detect/train/weights/best.pt"):
+    def load_yolo_model(self, model_path="best.pt"):
         import os
+        # Обратная совместимость: если в корне нет, но файл остался в папке сохранения от YOLO — берем оттуда
+        if not os.path.exists(model_path) and os.path.exists("runs/detect/train/weights/best.pt"):
+            model_path = "runs/detect/train/weights/best.pt"
+            
         if os.path.exists(model_path):
             try:
                 from ultralytics import YOLO
