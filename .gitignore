@@ -17,7 +17,14 @@ screenshots/
 templates/
 R2.v2i.yolov11.zip
 DATABESE/
-runs/
+runs/*
+!runs/detect
+runs/detect/*
+!runs/detect/train
+runs/detect/train/*
+!runs/detect/train/weights
+runs/detect/train/weights/*
+!runs/detect/train/weights/best.pt
 
 # IDE и OS
 .idea/
